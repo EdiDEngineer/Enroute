@@ -1,0 +1,441 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B11D78E029B7E22C000B32D4 /* EnrouteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D78DF29B7E22C000B32D4 /* EnrouteApp.swift */; };
+		B11D78E229B7E22C000B32D4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D78E129B7E22C000B32D4 /* ContentView.swift */; };
+		B11D78E429B7E22D000B32D4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B11D78E329B7E22D000B32D4 /* Assets.xcassets */; };
+		B11D78E729B7E22D000B32D4 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B11D78E629B7E22D000B32D4 /* Preview Assets.xcassets */; };
+		B11D78E929B7E22D000B32D4 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D78E829B7E22D000B32D4 /* Persistence.swift */; };
+		B11D78EC29B7E22D000B32D4 /* Enroute.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = B11D78EA29B7E22D000B32D4 /* Enroute.xcdatamodeld */; };
+		B11D791829B7EC9F000B32D4 /* FlightsEnrouteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D791329B7EC9F000B32D4 /* FlightsEnrouteView.swift */; };
+		B11D791929B7EC9F000B32D4 /* FilterFlights.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D791429B7EC9F000B32D4 /* FilterFlights.swift */; };
+		B11D791A29B7EC9F000B32D4 /* FlightFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D791529B7EC9F000B32D4 /* FlightFetcher.swift */; };
+		B11D791B29B7EC9F000B32D4 /* Airlines.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D791629B7EC9F000B32D4 /* Airlines.swift */; };
+		B11D791D29B7ECA9000B32D4 /* FoundationExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D791C29B7ECA9000B32D4 /* FoundationExtensions.swift */; };
+		B11D791F29B7ECE8000B32D4 /* Airports.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D791E29B7ECE8000B32D4 /* Airports.swift */; };
+		B11D792729B7ECF6000B32D4 /* FlightAware+AirlineInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D792129B7ECF6000B32D4 /* FlightAware+AirlineInfo.swift */; };
+		B11D792829B7ECF6000B32D4 /* FAFlight.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D792229B7ECF6000B32D4 /* FAFlight.swift */; };
+		B11D792929B7ECF6000B32D4 /* FlightAware+AirportInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D792329B7ECF6000B32D4 /* FlightAware+AirportInfo.swift */; };
+		B11D792A29B7ECF6000B32D4 /* FlightAwareRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D792429B7ECF6000B32D4 /* FlightAwareRequest.swift */; };
+		B11D792B29B7ECF6000B32D4 /* FlightSimulationData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D792529B7ECF6000B32D4 /* FlightSimulationData.swift */; };
+		B11D792C29B7ECF6000B32D4 /* FlightAware+Enroute.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D792629B7ECF6000B32D4 /* FlightAware+Enroute.swift */; };
+		B11D795029B7EDCE000B32D4 /* Airline.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D794D29B7EDCE000B32D4 /* Airline.swift */; };
+		B11D795129B7EDCE000B32D4 /* Flight.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D794E29B7EDCE000B32D4 /* Flight.swift */; };
+		B11D795229B7EDCE000B32D4 /* Airport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11D794F29B7EDCE000B32D4 /* Airport.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B11D78DC29B7E22C000B32D4 /* Enroute.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Enroute.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B11D78DF29B7E22C000B32D4 /* EnrouteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnrouteApp.swift; sourceTree = "<group>"; };
+		B11D78E129B7E22C000B32D4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B11D78E329B7E22D000B32D4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B11D78E629B7E22D000B32D4 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		B11D78E829B7E22D000B32D4 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		B11D78EB29B7E22D000B32D4 /* Enroute.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Enroute.xcdatamodel; sourceTree = "<group>"; };
+		B11D791329B7EC9F000B32D4 /* FlightsEnrouteView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightsEnrouteView.swift; sourceTree = "<group>"; };
+		B11D791429B7EC9F000B32D4 /* FilterFlights.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FilterFlights.swift; sourceTree = "<group>"; };
+		B11D791529B7EC9F000B32D4 /* FlightFetcher.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightFetcher.swift; sourceTree = "<group>"; };
+		B11D791629B7EC9F000B32D4 /* Airlines.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Airlines.swift; sourceTree = "<group>"; };
+		B11D791C29B7ECA9000B32D4 /* FoundationExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoundationExtensions.swift; sourceTree = "<group>"; };
+		B11D791E29B7ECE8000B32D4 /* Airports.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Airports.swift; sourceTree = "<group>"; };
+		B11D792129B7ECF6000B32D4 /* FlightAware+AirlineInfo.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "FlightAware+AirlineInfo.swift"; sourceTree = "<group>"; };
+		B11D792229B7ECF6000B32D4 /* FAFlight.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FAFlight.swift; sourceTree = "<group>"; };
+		B11D792329B7ECF6000B32D4 /* FlightAware+AirportInfo.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "FlightAware+AirportInfo.swift"; sourceTree = "<group>"; };
+		B11D792429B7ECF6000B32D4 /* FlightAwareRequest.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightAwareRequest.swift; sourceTree = "<group>"; };
+		B11D792529B7ECF6000B32D4 /* FlightSimulationData.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightSimulationData.swift; sourceTree = "<group>"; };
+		B11D792629B7ECF6000B32D4 /* FlightAware+Enroute.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "FlightAware+Enroute.swift"; sourceTree = "<group>"; };
+		B11D794D29B7EDCE000B32D4 /* Airline.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Airline.swift; sourceTree = "<group>"; };
+		B11D794E29B7EDCE000B32D4 /* Flight.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Flight.swift; sourceTree = "<group>"; };
+		B11D794F29B7EDCE000B32D4 /* Airport.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Airport.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B11D78D929B7E22C000B32D4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B11D78D329B7E22C000B32D4 = {
+			isa = PBXGroup;
+			children = (
+				B11D78DE29B7E22C000B32D4 /* Enroute */,
+				B11D78DD29B7E22C000B32D4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B11D78DD29B7E22C000B32D4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B11D78DC29B7E22C000B32D4 /* Enroute.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B11D78DE29B7E22C000B32D4 /* Enroute */ = {
+			isa = PBXGroup;
+			children = (
+				B11D794C29B7EDCE000B32D4 /* L12 */,
+				B11D792029B7ECF6000B32D4 /* FlightAware */,
+				B11D791629B7EC9F000B32D4 /* Airlines.swift */,
+				B11D791E29B7ECE8000B32D4 /* Airports.swift */,
+				B11D791429B7EC9F000B32D4 /* FilterFlights.swift */,
+				B11D791529B7EC9F000B32D4 /* FlightFetcher.swift */,
+				B11D791329B7EC9F000B32D4 /* FlightsEnrouteView.swift */,
+				B11D791C29B7ECA9000B32D4 /* FoundationExtensions.swift */,
+				B11D78DF29B7E22C000B32D4 /* EnrouteApp.swift */,
+				B11D78E129B7E22C000B32D4 /* ContentView.swift */,
+				B11D78E329B7E22D000B32D4 /* Assets.xcassets */,
+				B11D78E829B7E22D000B32D4 /* Persistence.swift */,
+				B11D78EA29B7E22D000B32D4 /* Enroute.xcdatamodeld */,
+				B11D78E529B7E22D000B32D4 /* Preview Content */,
+			);
+			path = Enroute;
+			sourceTree = "<group>";
+		};
+		B11D78E529B7E22D000B32D4 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				B11D78E629B7E22D000B32D4 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		B11D792029B7ECF6000B32D4 /* FlightAware */ = {
+			isa = PBXGroup;
+			children = (
+				B11D792129B7ECF6000B32D4 /* FlightAware+AirlineInfo.swift */,
+				B11D792229B7ECF6000B32D4 /* FAFlight.swift */,
+				B11D792329B7ECF6000B32D4 /* FlightAware+AirportInfo.swift */,
+				B11D792429B7ECF6000B32D4 /* FlightAwareRequest.swift */,
+				B11D792529B7ECF6000B32D4 /* FlightSimulationData.swift */,
+				B11D792629B7ECF6000B32D4 /* FlightAware+Enroute.swift */,
+			);
+			path = FlightAware;
+			sourceTree = "<group>";
+		};
+		B11D794C29B7EDCE000B32D4 /* L12 */ = {
+			isa = PBXGroup;
+			children = (
+				B11D794F29B7EDCE000B32D4 /* Airport.swift */,
+				B11D794D29B7EDCE000B32D4 /* Airline.swift */,
+				B11D794E29B7EDCE000B32D4 /* Flight.swift */,
+			);
+			path = L12;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B11D78DB29B7E22C000B32D4 /* Enroute */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B11D78EF29B7E22D000B32D4 /* Build configuration list for PBXNativeTarget "Enroute" */;
+			buildPhases = (
+				B11D78D829B7E22C000B32D4 /* Sources */,
+				B11D78D929B7E22C000B32D4 /* Frameworks */,
+				B11D78DA29B7E22C000B32D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Enroute;
+			productName = Enroute;
+			productReference = B11D78DC29B7E22C000B32D4 /* Enroute.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B11D78D429B7E22C000B32D4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					B11D78DB29B7E22C000B32D4 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+				};
+			};
+			buildConfigurationList = B11D78D729B7E22C000B32D4 /* Build configuration list for PBXProject "Enroute" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B11D78D329B7E22C000B32D4;
+			productRefGroup = B11D78DD29B7E22C000B32D4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B11D78DB29B7E22C000B32D4 /* Enroute */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B11D78DA29B7E22C000B32D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B11D78E729B7E22D000B32D4 /* Preview Assets.xcassets in Resources */,
+				B11D78E429B7E22D000B32D4 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B11D78D829B7E22C000B32D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B11D78E929B7E22D000B32D4 /* Persistence.swift in Sources */,
+				B11D78E229B7E22C000B32D4 /* ContentView.swift in Sources */,
+				B11D791829B7EC9F000B32D4 /* FlightsEnrouteView.swift in Sources */,
+				B11D78EC29B7E22D000B32D4 /* Enroute.xcdatamodeld in Sources */,
+				B11D791A29B7EC9F000B32D4 /* FlightFetcher.swift in Sources */,
+				B11D795029B7EDCE000B32D4 /* Airline.swift in Sources */,
+				B11D791D29B7ECA9000B32D4 /* FoundationExtensions.swift in Sources */,
+				B11D792729B7ECF6000B32D4 /* FlightAware+AirlineInfo.swift in Sources */,
+				B11D791B29B7EC9F000B32D4 /* Airlines.swift in Sources */,
+				B11D795129B7EDCE000B32D4 /* Flight.swift in Sources */,
+				B11D792A29B7ECF6000B32D4 /* FlightAwareRequest.swift in Sources */,
+				B11D792B29B7ECF6000B32D4 /* FlightSimulationData.swift in Sources */,
+				B11D795229B7EDCE000B32D4 /* Airport.swift in Sources */,
+				B11D791F29B7ECE8000B32D4 /* Airports.swift in Sources */,
+				B11D78E029B7E22C000B32D4 /* EnrouteApp.swift in Sources */,
+				B11D792929B7ECF6000B32D4 /* FlightAware+AirportInfo.swift in Sources */,
+				B11D792829B7ECF6000B32D4 /* FAFlight.swift in Sources */,
+				B11D791929B7EC9F000B32D4 /* FilterFlights.swift in Sources */,
+				B11D792C29B7ECF6000B32D4 /* FlightAware+Enroute.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B11D78ED29B7E22D000B32D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B11D78EE29B7E22D000B32D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B11D78F029B7E22D000B32D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Enroute/Preview Content\"";
+				DEVELOPMENT_TEAM = 8PGZ5N4XCZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.addyung.projects.ios.Enroute;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B11D78F129B7E22D000B32D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Enroute/Preview Content\"";
+				DEVELOPMENT_TEAM = 8PGZ5N4XCZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.addyung.projects.ios.Enroute;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B11D78D729B7E22C000B32D4 /* Build configuration list for PBXProject "Enroute" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11D78ED29B7E22D000B32D4 /* Debug */,
+				B11D78EE29B7E22D000B32D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B11D78EF29B7E22D000B32D4 /* Build configuration list for PBXNativeTarget "Enroute" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B11D78F029B7E22D000B32D4 /* Debug */,
+				B11D78F129B7E22D000B32D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		B11D78EA29B7E22D000B32D4 /* Enroute.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				B11D78EB29B7E22D000B32D4 /* Enroute.xcdatamodel */,
+			);
+			currentVersion = B11D78EB29B7E22D000B32D4 /* Enroute.xcdatamodel */;
+			path = Enroute.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = B11D78D429B7E22C000B32D4 /* Project object */;
+}
